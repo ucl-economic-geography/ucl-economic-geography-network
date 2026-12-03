@@ -7,6 +7,7 @@ institution = "Queen Mary University of London"
 author_url = "https://www.qmul.ac.uk/geog/staff/academicstaff/profiles/melachroinosk.html"
 highlight = false
 time = "17:00 UTC"
+buttons = [{name = "Video", url = "https://liveuclac-my.sharepoint.com/personal/ucfnmna_ucl_ac_uk/_layouts/15/stream.aspx?id=%2Fpersonal%2Fucfnmna%5Fucl%5Fac%5Fuk%2FDocuments%2FRecordings%2FUCL%20Economic%20Geography%20Network%2D20261119%5F171327%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E05f07aba%2D3e53%2D4abf%2Da171%2Dfde2f0136901"}]
 image = "melachroinos.jpg.webp"
 +++
 
