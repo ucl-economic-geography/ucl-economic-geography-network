@@ -30,19 +30,16 @@ Further details on our [UCL webpage](https://www.ucl.ac.uk/bartlett/events/2026/
 
 {{ grid(
     text = [
-        ["Dr Konstantinos Melachroinos","Queen Mary University of London (QMUL)"],
         ["Dr Maximilian Günnewig-Mönert","The Bartlett School of Sustainable Construction (UCL)"],
         ["Dr Rachael Squire","Royal Holloway University of London (RHUL)"],
         ["Dr Rachael Squire","University of Birmingham"],
     ],
     urls = [
-        "https://www.qmul.ac.uk/geog/staff/academicstaff/profiles/melachroinosk.html",
         "https://mguennewigmoenert.github.io/index.html",
         "https://pure.royalholloway.ac.uk/en/persons/rachael-squire/",
         "https://research.birmingham.ac.uk/en/persons/johanne-bruun/",
     ],
     images = [
-        "melachroinos.jpg.webp",
         "max_gm.jpg.webp",
         "RSPicture.webp",
         "JBruun.webp",
@@ -64,6 +61,7 @@ Further details on our [UCL webpage](https://www.ucl.ac.uk/bartlett/events/2026/
         ["Dr Handuo Deng", "University College London (UCL)"],
         ["Mr Matthew Whearty", "University College London (UCL)"],
         ["Dr Stefan Horn","UCL Institute for Innovation and Public Purpose"],
+        ["Dr Konstantinos Melachroinos","Queen Mary University of London (QMUL)"],
     ],
     urls = [
         "https://pure.royalholloway.ac.uk/en/persons/laurie-parsons/",
@@ -73,6 +71,7 @@ Further details on our [UCL webpage](https://www.ucl.ac.uk/bartlett/events/2026/
         "https://profiles.ucl.ac.uk/90195-handuo-deng",
         "https://profiles.ucl.ac.uk/101813-matthew-whearty",
         "https://profiles.ucl.ac.uk/85791-stefan-horn",
+        "https://www.qmul.ac.uk/geog/staff/academicstaff/profiles/melachroinosk.html",
     ],
     images = [
         "LP_Headshot_2020.webp",
@@ -82,6 +81,7 @@ Further details on our [UCL webpage](https://www.ucl.ac.uk/bartlett/events/2026/
         "HDPicture.webp",
         "MWPicture.webp",
         "SHPicture.jpeg",
+        "melachroinos.jpg.webp",
     ],
     narrow = true) }}
 
