@@ -33,16 +33,19 @@ Further details on our [UCL webpage](https://www.ucl.ac.uk/bartlett/events/2026/
         ["Dr Maximilian Günnewig-Mönert","The Bartlett School of Sustainable Construction (UCL)"],
         ["Dr Rachael Squire","Royal Holloway University of London (RHUL)"],
         ["Dr Rachael Squire","University of Birmingham"],
+        ["Dr Esther Boler (Imperial College London)"],
     ],
     urls = [
         "https://mguennewigmoenert.github.io/index.html",
         "https://pure.royalholloway.ac.uk/en/persons/rachael-squire/",
         "https://research.birmingham.ac.uk/en/persons/johanne-bruun/",
+        "https://profiles.imperial.ac.uk/e.boler/about",
     ],
     images = [
         "max_gm.jpg.webp",
         "RSPicture.webp",
         "JBruun.webp",
+        "EBPicture.jpg",
     ],
     narrow = true) }}
 
