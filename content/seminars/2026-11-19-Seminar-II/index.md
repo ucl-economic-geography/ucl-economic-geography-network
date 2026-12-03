@@ -5,7 +5,7 @@ date = 2026-11-19
 author = "Dr Konstantinos Melachroinos"
 institution = "Queen Mary University of London"
 author_url = "https://www.qmul.ac.uk/geog/staff/academicstaff/profiles/melachroinosk.html"
-highlight = true
+highlight = false
 time = "17:00 UTC"
 image = "melachroinos.jpg.webp"
 +++
